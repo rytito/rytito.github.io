@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raul Y. Tito Tadeo — Microbiome & Gut Eukaryote Research</title>
-<meta name="description" content="Raul Yhossef Tito Tadeo — microbiome researcher (KU Leuven): quantitative multi-domain microbiome profiling, gut eukaryotes, microbiome in health and disease, and population studies across lifestyles.">
+<title>Raul Y. Tito Tadeo — Microbiome Research from Sample to Analysis</title>
+<meta name="description" content="Raul Yhossef Tito Tadeo — molecular biologist (PhD) and project manager for microbiome research in the Global South (KU Leuven / VIB): fieldwork in the Peruvian Amazon, the Andes and Bhutan, laboratory setup, Nanopore sequencing, bioinformatics pipelines, quantitative microbiome profiling and gut eukaryotes.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🦠</text></svg>">
 <style>
   :root {
@@ -41,6 +41,8 @@
   .tagline { color: var(--accent); font-weight: 600; margin-top: 0.4rem; }
   .affil { color: var(--muted); font-size: 0.95rem; margin-top: 0.2rem; }
   .lede { color: var(--muted); margin-top: 1.1rem; max-width: 62ch; }
+  .lede + .lede { margin-top: 0.7rem; }
+  .es { font-size: 0.92rem; }
   .links { margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .links a {
     display: inline-block; padding: 0.35rem 0.9rem; border-radius: 999px;
@@ -60,17 +62,27 @@
   .card h3 { font-size: 1.02rem; margin-bottom: 0.25rem; }
   .card p { font-size: 0.95rem; color: var(--muted); }
   .card .meta { font-size: 0.82rem; color: var(--muted); margin-top: 0.45rem; }
+  .card .role {
+    display: inline-block; font-size: 0.74rem; font-weight: 600;
+    letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent);
+    background: var(--accent-soft); border-radius: 6px; padding: 0.05rem 0.45rem;
+    margin-left: 0.3rem; vertical-align: middle;
+  }
   ul.pubs { list-style: none; }
   ul.pubs li {
     padding: 0.75rem 0; border-bottom: 1px solid var(--rule);
     font-size: 0.95rem;
   }
   ul.pubs li:last-child { border-bottom: none; }
+  ul.pubs li a { color: var(--ink); text-decoration: none; }
+  ul.pubs li a:hover { color: var(--accent); text-decoration: underline; }
   ul.pubs .venue { color: var(--muted); font-size: 0.88rem; }
+  ul.pubs .venue a { color: var(--muted); }
   .photo-grid {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 0.9rem;
+    gap: 0.9rem; margin-top: 0.4rem; margin-bottom: 1.4rem;
   }
+  .photo-grid.single { grid-template-columns: minmax(210px, 360px); }
   .photo-grid figure { margin: 0; }
   .photo-grid img {
     width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
@@ -79,9 +91,16 @@
   .photo-grid figcaption {
     font-size: 0.82rem; color: var(--muted); margin-top: 0.4rem; line-height: 1.4;
   }
+  table.tools { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  table.tools td { padding: 0.6rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  table.tools tr:last-child td { border-bottom: none; }
+  table.tools td:first-child { white-space: nowrap; padding-right: 1.2rem; font-weight: 600; }
+  table.tools td:last-child { color: var(--muted); }
+  code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; }
   em { font-style: italic; }
   a.plain { color: var(--accent); text-decoration: none; }
   a.plain:hover { text-decoration: underline; }
+  .note { margin-top: 0.8rem; font-size: 0.88rem; color: var(--muted); }
   footer {
     margin-top: 3.5rem; padding-top: 1.4rem; border-top: 1px solid var(--rule);
     color: var(--muted); font-size: 0.85rem;
@@ -93,23 +112,34 @@
 <main>
   <header>
     <h1>Raul Y. Tito Tadeo</h1>
-    <p class="tagline">Microbiome &amp; gut eukaryote research</p>
-    <p class="affil">KU Leuven · Raes Lab (VIB Center for Microbiology)</p>
+    <p class="tagline">Molecular biologist · Microbiome research in the Global South</p>
+    <p class="affil">Senior Staff Scientist &amp; Project Manager · Raes Lab, Rega Institute,
+      KU&nbsp;Leuven / VIB Center for Microbiology</p>
     <p class="lede">
       I study the human gut microbiome as a multi-domain ecosystem — bacteria
-      together with their eukaryotic neighbours. My recent work spans
-      quantitative microbiome profiling and its confounders, the role of gut
-      eukaryotes such as <em>Blastocystis</em> in metabolic health, microbiome
-      signatures in disease cohorts from gut–brain disorders to preclinical
-      rheumatoid arthritis, and equitable microbiome research with communities
-      across the urbanization continuum, from Flanders to the Peruvian Amazon.
-      Dual doctorate: Biomedical Sciences (KU&nbsp;Leuven) and Bio-Engineering
-      Sciences (Vrije Universiteit Brussel).
+      together with their eukaryotic neighbours — and I run the projects that
+      make this research possible in remote places. My work goes from sample to
+      analysis: leading field teams in the Peruvian Amazon, the high Andes and
+      the Bhutanese Himalaya; setting up and running molecular laboratories;
+      sequencing (Sanger, Illumina, Oxford Nanopore); building bioinformatics
+      pipelines for microbiome data; and training local partners.
+    </p>
+    <p class="lede">
+      Research themes: quantitative microbiome profiling and its confounders,
+      gut eukaryotes such as <em>Blastocystis</em>, microbiome signatures in
+      disease cohorts, and equitable microbiome research with communities across
+      the urbanization continuum. Dual doctorate in Biomedical Sciences
+      (KU&nbsp;Leuven) and Bio-Engineering Sciences (Vrije Universiteit Brussel);
+      earlier career in ancient DNA and paleomicrobiology (University of
+      Oklahoma).
+    </p>
+    <p class="lede es">
+      Biólogo molecular peruano-belga · Investigador Distinguido RENACYT (P0229433).
     </p>
     <div class="links">
       <a href="https://github.com/rytito">GitHub</a>
       <a href="https://orcid.org/0000-0001-9660-7621">ORCID</a>
-      <a href="mailto:raulyhossef.titotadeo@kuleuven.be">Email</a>
+      <a href="mailto:rytito@gmail.com">Email</a>
     </div>
   </header>
 
@@ -119,102 +149,281 @@
       <h3>Quantitative, multi-domain microbiome profiling</h3>
       <p>Moving the field from relative to quantitative profiles — microbial
         load, confounders, and what they change about disease associations.</p>
-      <p class="meta">Nature Medicine 2024 · Nature 2017</p>
+      <p class="meta">
+        <a class="plain" href="https://doi.org/10.1038/s41591-024-02963-2">Nature Medicine 2024</a> ·
+        <a class="plain" href="https://doi.org/10.1038/s41467-021-27098-7">Nature Communications 2021</a> ·
+        <a class="plain" href="https://doi.org/10.1038/nature24460">Nature 2017</a></p>
     </div>
     <div class="card">
       <h3>Gut eukaryotes in human health</h3>
       <p><em>Blastocystis</em> and other single-cell eukaryotes: their
         prevalence and subtypes at population scale, links to metabolic
         health, and the methodological pitfalls of studying them.</p>
-      <p class="meta">Gut 2019 · Trends in Parasitology 2025 · Clinical Nutrition 2026</p>
+      <p class="meta">
+        <a class="plain" href="https://doi.org/10.1136/gutjnl-2018-316106">Gut 2019</a> ·
+        <a class="plain" href="https://doi.org/10.1016/j.pt.2024.12.011">Trends in Parasitology 2025</a> ·
+        <a class="plain" href="https://doi.org/10.1016/j.clnu.2026.106736">Clinical Nutrition 2026</a> ·
+        <a class="plain" href="https://github.com/rytito/blastocystis-ssu-curation">GenBank SSU curation</a></p>
     </div>
     <div class="card">
       <h3>Microbiome across lifestyles and geography</h3>
-      <p>How industrialization and urbanization reshape the gut ecosystem —
-        including how to do this research with, not on, Amazonian
-        communities.</p>
-      <p class="meta">Trends in Microbiology 2025 · FWO &amp; VIB/Raes Lab projects
-        (Flora Intestinal Nativa Peruana) · Project manager</p>
+      <p>How industrialization, urbanization and diet reshape the gut
+        ecosystem — and how to do this research with, not on, communities in
+        the Amazon, the Andes and the Himalaya.</p>
+      <p class="meta">
+        <a class="plain" href="https://doi.org/10.1016/j.tim.2025.08.007">Trends in Microbiology 2025</a> ·
+        <a class="plain" href="https://doi.org/10.1038/ncomms7505">Nature Communications 2015</a> ·
+        MOOI, FLIN, MicroAndes, EATWELL projects</p>
     </div>
     <div class="card">
-      <h3>Microbiome in disease cohorts</h3>
+      <h3>Microbiome in disease cohorts and interventions</h3>
       <p>Gut–brain interactions in functional dyspepsia, preclinical
-        rheumatoid arthritis, HIV and iron status, colorectal cancer.</p>
-      <p class="meta">Gut Microbes 2024 · RMD Open 2024 · IWT colorectal cancer
-        project · Project manager</p>
+        rheumatoid arthritis, Crohn's disease, HIV and iron status, colorectal
+        cancer, and a randomized metformin trial in Iran.</p>
+      <p class="meta">
+        <a class="plain" href="https://doi.org/10.1136/rmdopen-2023-003589">RMD Open 2024</a> ·
+        <a class="plain" href="https://doi.org/10.1136/gutjnl-2022-327313">Gut 2023</a> ·
+        <a class="plain" href="https://doi.org/10.1111/jhn.13171">J Hum Nutr Diet 2023</a> ·
+        <a class="plain" href="https://doi.org/10.1530/EJE-18-0826">Eur J Endocrinol 2019</a></p>
     </div>
   </section>
 
   <section>
-    <h2>Fieldwork</h2>
+    <h2>Projects and fieldwork</h2>
+
+    <div class="card">
+      <h3>MicroAndes <span class="role">2025–2027 · Co-lead</span></h3>
+      <p>Characterizing tocosh, a traditional fermented potato product, to
+        strengthen Andean micro-producer communities: research, community
+        engagement and capacity building. Includes a six-month training course
+        in microbiology, molecular biology and bioinformatics for partner teams,
+        and the <code>ont16s</code> and <code>ontits</code> Nanopore pipelines.</p>
+      <p class="meta">VLIR-UOS · KU&nbsp;Leuven &amp; Universidad Nacional del Centro del Perú ·
+        <a class="plain" href="https://research.kuleuven.be/portal/nl/project/3M250529">Project page</a> ·
+        <a class="plain" href="https://github.com/rytito/MicroAndes_training_material">Training material</a></p>
+    </div>
     <div class="photo-grid">
-      <figure>
-        <img src="assets/images/mooi_team.jpg"
-             alt="MOOI expedition team holding the Peruvian flag in the Amazon">
-        <figcaption><a class="plain"
-          href="https://research.kuleuven.be/portal/en/project/3M200058">MOOI</a>
-          expedition team, Peruvian Amazon — long-term observatory of
-          industrialization-induced gut microbiome change (FWO).</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/images/flin_team.jpg"
-             alt="Flora Intestinal Nativa Peruana field team in Peru">
-        <figcaption>Flora Intestinal Nativa Peruana (FLIN) field team —
-          multi-domain microbiome study across the urbanization
-          continuum.</figcaption>
-      </figure>
       <figure>
         <img src="assets/images/microandes_fermentation_pool.jpg"
              alt="Tocosh fermentation pool in the Peruvian Andes">
-        <figcaption>Tocosh fermentation pool in the high Andes —
-          <a class="plain"
-          href="https://research.kuleuven.be/portal/nl/project/3M250529">MicroAndes</a>
-          (VLIR, KU&nbsp;Leuven &amp; Universidad Nacional del Centro del
-          Perú).</figcaption>
+        <figcaption>Tocosh fermentation pool in the high Andes.</figcaption>
       </figure>
       <figure>
         <img src="assets/images/microandes_fieldwork.jpg"
              alt="Sampling tocosh with a local producer community">
-        <figcaption>Sampling tocosh with a producer community —
-          MicroAndes.</figcaption>
+        <figcaption>Sampling tocosh with a producer community.</figcaption>
       </figure>
       <figure>
         <img src="assets/images/microandes_tocosh.jpg"
              alt="Freshly harvested fermented tocosh potatoes">
-        <figcaption>Freshly harvested fermented tocosh —
-          MicroAndes.</figcaption>
+        <figcaption>Freshly harvested fermented tocosh.</figcaption>
       </figure>
     </div>
+
+    <div class="card">
+      <h3>EATWELL — Bhutan <span class="role">2023– · Microbiome phase</span></h3>
+      <p>Integrated ethnographies of food systems and health in Bhutan. I
+        coordinate the nutrition and gut microbiome phase with Bhutanese
+        partners: field campaigns in mountain communities, training of local
+        research assistants, and adapting stool sampling, processing and
+        preservation to high altitude and remote access. Cross-sectional and
+        longitudinal designs with shotgun metagenomics.</p>
+      <p class="meta">Research Council of Norway · KGUMSB, RCDC, Royal University of Bhutan,
+        OsloMet, UiO, UiA, KU&nbsp;Leuven / VIB ·
+        <a class="plain" href="https://www.eatwell-bhutan.net/">Project site</a> ·
+        <a class="plain" href="https://www.eatwell-bhutan.net/post/the-nutrition-and-gut-microbiome-phase-of-eatwell-got-finally-started">Microbiome phase starts</a> ·
+        <a class="plain" href="https://www.eatwell-bhutan.net/post/the-visit-by-the-raes-lab-has-successfully-concluded">Raes Lab visit</a></p>
+    </div>
+    <div class="photo-grid">
+      <figure>
+        <img src="assets/images/eatwell_laya_festival.jpg"
+             alt="Raul Tito in Bhutanese gho next to a decorated yak at the Royal Highland Festival, Laya">
+        <figcaption>Royal Highland Festival, Laya — EATWELL field visit, October 2025.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/eatwell_rcdc_workshop.jpg"
+             alt="EATWELL and RCDC staff in lab coats posing in the RCDC entrance hall, Thimphu">
+        <figcaption>Capacity-building workshop with the Royal Centre for Disease
+          Control (RCDC), Thimphu.</figcaption>
+      </figure>
+    </div>
+    <p class="note" style="margin-top:-0.8rem; margin-bottom:1.4rem">Photos:
+      <a class="plain" href="https://www.eatwell-bhutan.net/">EATWELL project</a>.</p>
+
+    <div class="card">
+      <h3>MOOI — Long-term observatory of industrialization-induced gut microbiome change
+        <span class="role">2020–2023 · Co-promotor</span></h3>
+      <p>Remote Matsés communities in the Peruvian Amazon: a long-term
+        observatory of how industrialization reshapes the human gut microbiome.</p>
+      <p class="meta">FWO ·
+        <a class="plain" href="https://research.kuleuven.be/portal/en/project/3M200058">Project page</a></p>
+    </div>
+    <div class="photo-grid">
+      <figure>
+        <img src="assets/images/mooi_team.jpg"
+             alt="MOOI expedition team holding the Peruvian flag in the Amazon">
+        <figcaption>MOOI expedition team, Peruvian Amazon.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/mooi_canoe_rio_yavari.jpg"
+             alt="Dugout canoe loaded with equipment and a solar panel beside the Peruvian Navy vessel Río Yavari">
+        <figcaption>Team and equipment, solar panel included, loading into a
+          canoe beside the Peruvian Navy's Río Yavari.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/mooi_field_lab_setup.jpg"
+             alt="Setting up a field laboratory in a wooden house: portable freezer, power stations and equipment cases">
+        <figcaption>Setting up the mobile laboratory in a Matsés community:
+          portable freezer, battery power stations, equipment cases.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/mooi_laptop_power_station.jpg"
+             alt="Raul Tito sitting on the floor working on a laptop plugged into a portable power station">
+        <figcaption>Data entry off a battery power station — the lab runs on
+          solar power.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/mooi_blood_processing.jpg"
+             alt="Raul Tito pipetting blood tubes at a field bench next to a benchtop analyser">
+        <figcaption>Processing blood samples in the field laboratory.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/mooi_microscopy_sample_log.jpg"
+             alt="Two team members at a field bench: one at a microscope, one logging samples">
+        <figcaption>Microscopy and sample registration at the field bench.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/mooi_night_microscopy.jpg"
+             alt="Raul Tito with a headlamp and a colleague at microscopes at night in the field laboratory">
+        <figcaption>Night shift at the microscopes.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/mooi_community_hall_lab.jpg"
+             alt="Field laboratory in a community hall with freezer, microscope and paper sample bags">
+        <figcaption>Field laboratory in a community hall: freezer, microscope and
+          the day's sample bags.</figcaption>
+      </figure>
+    </div>
+
+    <div class="card">
+      <h3>Flora Intestinal Nativa Peruana (FLIN) <span class="role">2014–2018 · Co-PI &amp; project manager</span></h3>
+      <p>Multi-domain microbiome study of Peruvian populations along the
+        urbanization gradient, from traditional coastal and Amazonian
+        communities to Lima.</p>
+      <p class="meta">VIB / Raes Lab ·
+        <a class="plain" href="https://doi.org/10.1038/ncomms7505">Nature Communications 2015</a></p>
+    </div>
+    <div class="photo-grid single">
+      <figure>
+        <img src="assets/images/flin_team.jpg"
+             alt="Flora Intestinal Nativa Peruana field team in Peru">
+        <figcaption>FLIN field team, Peru.</figcaption>
+      </figure>
+    </div>
+
+    <div class="card">
+      <h3>Metformin and the gut microbiota — Tehran <span class="role">2019</span></h3>
+      <p>Collaboration with the Endocrinology and Metabolism Research Institute,
+        Tehran University of Medical Sciences: gut microbiota alterations in a
+        randomized, double-blind metformin trial in non-diabetic obese women.</p>
+      <p class="meta">
+        <a class="plain" href="https://doi.org/10.1530/EJE-18-0826">European Journal of Endocrinology 2019</a> ·
+        <a class="plain" href="https://pubmed.ncbi.nlm.nih.gov/30540558/">PubMed</a></p>
+    </div>
+    <!-- Iran photo: drop a file at assets/images/iran_tehran.jpg and uncomment.
+    <div class="photo-grid">
+      <figure>
+        <img src="assets/images/iran_tehran.jpg"
+             alt="Collaboration visit, Tehran">
+        <figcaption>With the EMRI team, Tehran University of Medical Sciences.</figcaption>
+      </figure>
+    </div>
+    -->
+
+    <div class="card">
+      <h3>Colorectal cancer microbiome <span class="role">2015–2019 · Project manager</span></h3>
+      <p>Human and microbial genetic components in premalignant adenoma and
+        colorectal cancer, leading to the quantitative-profiling reassessment of
+        established microbial markers.</p>
+      <p class="meta">IWT ·
+        <a class="plain" href="https://doi.org/10.1038/s41591-024-02963-2">Nature Medicine 2024</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pipelines and tools</h2>
+    <table class="tools">
+      <tr>
+        <td><a class="plain" href="https://github.com/rytito/ont16s">ont16s</a></td>
+        <td>Oxford Nanopore full-length 16S rRNA, from raw POD5 to a phyloseq
+          object in one command (Nextflow, Dorado, Emu). Documented in Spanish and English.</td>
+      </tr>
+      <tr>
+        <td><a class="plain" href="https://github.com/rytito/ontits">ontits</a></td>
+        <td>Oxford Nanopore dual-indexed fungal ITS amplicons, POD5 to phyloseq
+          (Nextflow, cutadapt, Emu/UNITE).</td>
+      </tr>
+      <tr>
+        <td><a class="plain" href="https://github.com/rytito/blastocystis-ssu-curation">blastocystis-ssu-curation</a></td>
+        <td>Curation of every <em>Blastocystis</em> SSU rRNA record in GenBank:
+          content-validated subtype assignment, novel-cluster detection, full
+          provenance (Python).</td>
+      </tr>
+      <tr>
+        <td><a class="plain" href="https://github.com/rytito/MicroAndes_training_material">MicroAndes training</a></td>
+        <td>Six-month course in microbiology, molecular biology and
+          bioinformatics for partner teams in Peru.</td>
+      </tr>
+    </table>
+    <p class="note">I develop pipelines for 16S/18S amplicon and shotgun
+      metagenomic data from second- and third-generation sequencers, in R,
+      Python, Bash and Nextflow.</p>
   </section>
 
   <section>
     <h2>Selected publications</h2>
     <ul class="pubs">
-      <li>Microbiome confounders and quantitative profiling challenge predicted
-        microbial targets in colorectal cancer development.
-        <div class="venue">Nature Medicine, 2024</div></li>
-      <li>Pitfalls in gut single-cell eukaryote research.
+      <li><a href="https://doi.org/10.1038/s41591-024-02963-2">Microbiome confounders and quantitative profiling challenge predicted
+        microbial targets in colorectal cancer development.</a>
+        <div class="venue">Nature Medicine, 2024 · first author</div></li>
+      <li><a href="https://doi.org/10.1016/j.pt.2024.12.011">Pitfalls in gut single-cell eukaryote research.</a>
         <div class="venue">Trends in Parasitology, 2025</div></li>
-      <li>Navigating trust and science: microbiome research in the Amazon.
+      <li><a href="https://doi.org/10.1016/j.tim.2025.08.007">Navigating trust and science: microbiome research in the Amazon.</a>
         <div class="venue">Trends in Microbiology, 2025</div></li>
-      <li>Population-level analysis of <em>Blastocystis</em> subtype prevalence
-        and variation in the human gut microbiota.
-        <div class="venue">Gut, 2019</div></li>
-      <li>Quantitative microbiome profiling links gut community variation to
-        microbial load.
+      <li><a href="https://doi.org/10.1038/s41467-021-27098-7">Temporal variability in quantitative human gut microbiome profiles and
+        implications for clinical research.</a>
+        <div class="venue">Nature Communications, 2021</div></li>
+      <li><a href="https://doi.org/10.1136/gutjnl-2018-316106">Population-level analysis of <em>Blastocystis</em> subtype prevalence
+        and variation in the human gut microbiota.</a>
+        <div class="venue">Gut, 2019 · first author</div></li>
+      <li><a href="https://doi.org/10.1530/EJE-18-0826">Metformin induces weight loss associated with gut microbiota alteration
+        in non-diabetic obese women: a randomized double-blind clinical trial.</a>
+        <div class="venue">European Journal of Endocrinology, 2019 · with EMRI, Tehran</div></li>
+      <li><a href="https://doi.org/10.1038/nature24460">Quantitative microbiome profiling links gut community variation to
+        microbial load.</a>
         <div class="venue">Nature, 2017</div></li>
-      <li>Population-level analysis of gut microbiome variation.
+      <li><a href="https://doi.org/10.1126/science.aad3503">Population-level analysis of gut microbiome variation.</a>
         <div class="venue">Science, 2016</div></li>
+      <li><a href="https://doi.org/10.1038/ncomms7505">Subsistence strategies in traditional societies distinguish gut
+        microbiomes.</a>
+        <div class="venue">Nature Communications, 2015</div></li>
+      <li><a href="https://doi.org/10.1038/ng.2906">Pathogens and host immunity in the ancient human oral cavity.</a>
+        <div class="venue">Nature Genetics, 2014</div></li>
+      <li><a href="https://doi.org/10.1371/journal.pone.0051146">Insights from characterizing extinct human gut microbiomes.</a>
+        <div class="venue">PLoS ONE, 2012 · first author</div></li>
+      <li><a href="https://doi.org/10.1371/journal.pone.0003703">Phylotyping and functional analysis of two ancient human microbiomes.</a>
+        <div class="venue">PLoS ONE, 2008 · first author</div></li>
     </ul>
-    <p style="margin-top:0.8rem; font-size:0.88rem; color:var(--muted)">
-      Full list (66 works) on
+    <p class="note">
+      Full list (60+ works) on
       <a class="plain" href="https://orcid.org/0000-0001-9660-7621">ORCID</a>.
     </p>
   </section>
 
   <footer>
     Raul Yhossef Tito Tadeo ·
-    <a href="mailto:raulyhossef.titotadeo@kuleuven.be">raulyhossef.titotadeo@kuleuven.be</a>
+    <a href="mailto:rytito@gmail.com">rytito@gmail.com</a>
+    · <a href="mailto:raulyhossef.titotadeo@kuleuven.be">raulyhossef.titotadeo@kuleuven.be</a>
     · <a href="https://github.com/rytito">github.com/rytito</a>
     · <a href="https://orcid.org/0000-0001-9660-7621">ORCID 0000-0001-9660-7621</a>
   </footer>
